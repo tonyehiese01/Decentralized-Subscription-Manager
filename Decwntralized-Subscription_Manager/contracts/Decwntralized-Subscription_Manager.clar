@@ -97,7 +97,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new subscription
 (define-public (create-subscription (provider principal) (amount uint) (interval uint))
   (let ((subscription-id (var-get next-subscription-id))

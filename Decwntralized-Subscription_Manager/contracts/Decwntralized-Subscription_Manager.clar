@@ -192,7 +192,6 @@
     )
   )
 )
-
 ;; Update subscription amount (provider only)
 (define-public (update-subscription-amount (subscription-id uint) (new-amount uint))
   (let ((subscription (unwrap! (get-subscription subscription-id) ERR-NOT-FOUND)))

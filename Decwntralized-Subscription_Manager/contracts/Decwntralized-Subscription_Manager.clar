@@ -210,7 +210,6 @@
     )
   )
 )
-
 ;; Pause/Resume subscription (subscriber only)
 (define-public (toggle-subscription (subscription-id uint))
   (let ((subscription (unwrap! (get-subscription subscription-id) ERR-NOT-FOUND)))

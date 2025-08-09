@@ -249,7 +249,6 @@
     )
   )
 )
-
 ;; Get subscription status with payment info
 (define-read-only (get-subscription-status (subscription-id uint))
   (match (get-subscription subscription-id)

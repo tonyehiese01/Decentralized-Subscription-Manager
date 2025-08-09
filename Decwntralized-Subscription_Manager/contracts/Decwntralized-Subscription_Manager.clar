@@ -143,7 +143,6 @@
     )
   )
 )
-
 ;; Make a subscription payment
 (define-public (pay-subscription (subscription-id uint))
   (let ((subscription (unwrap! (get-subscription subscription-id) ERR-NOT-FOUND))

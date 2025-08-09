@@ -175,7 +175,6 @@
     )
   )
 )
-
 ;; Cancel subscription (subscriber only)
 (define-public (cancel-subscription (subscription-id uint))
   (let ((subscription (unwrap! (get-subscription subscription-id) ERR-NOT-FOUND)))

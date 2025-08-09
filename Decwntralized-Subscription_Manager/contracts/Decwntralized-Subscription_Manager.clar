@@ -226,7 +226,6 @@
     )
   )
 )
-
 ;; Batch payment for multiple subscriptions
 (define-public (batch-pay-subscriptions (subscription-ids (list 10 uint)))
   (begin
